@@ -1,0 +1,59 @@
+<html>
+    <head><title>Number</title></head>
+    <body>
+        <script type="text/javascript">
+            var a = 20; // Number
+            var b = 20.5; // Number
+            var c = 12e2; // Number
+            var sum = a + b;
+            document.write("The sum is " + sum);
+            alert("The sum is " + sum);
+            console.log("The sum is " + sum);
+
+            document.write("<br>");
+            document.write("The value of c is " + c);
+            document.write("<br>");
+            document.write(parseInt(b)); // convert to integer
+
+            var num = 20.12345;
+            document.write("<br>");
+            document.write(num.toFixed(0));
+            document.write("<br>");
+            document.write(num.toFixed(3));
+
+            // NaN --> Not a Number
+            document.write("<br>");
+            document.write("sdfjk" * 2);
+
+            // Infinity
+            document.write("<br>");
+            document.write(234 / 0); // Infinity
+            document.write("<br>");
+            document.write(-234 / 0); // - Infinity
+
+            // Math object
+            document.write("<br>");
+            document.write(Math.PI);
+
+        // Area of circle (Formula based numerical questions)
+        var r = Number(prompt("Enter radius:"));
+        var area = Math.PI * r * r;
+        document.write("<br>");
+        document.write("The area of circle is " + area);
+
+        // Square root of a number
+        var num = Number(prompt("Enter a number:"));
+        document.write("<br>");
+        document.write("The square root of " + num + " is " + Math.sqrt(num));
+        // Cube of number
+        var num = Number(prompt("Enter a number:"));
+        document.write("<br>");
+        document.write("The cube of " + num + " is " + Math.pow(num, 3));
+
+        // Min Max of 5 number
+        document.write("<br>");
+        var min = Math.min(23, 54, 0, -12, 56);
+        document.write("Minimum = " + min);
+        </script>
+    </body>
+</html>

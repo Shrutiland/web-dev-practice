@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <title>Calculator</title>
+        <style>
+            button {
+                width: 100%;
+            }
+        </style>
+    </head>
+    <body>
+        <table>
+            <tr>
+                <td colspan="5"><input id="screen" type="text"></td>
+            </tr>
+            <tr>
+                <td><button onclick="addToScreen(event, 7)">7</button></td>
+                <td><button onclick="addToScreen(event, 8)">8</button></td>
+                <td><button onclick="addToScreen(event, 9)">9</button></td>
+                <td><button onclick="addToScreen(event, '/')">/</button></td>
+                <td><button onclick="clearScreen(event)">C</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="addToScreen(event, 4)">4</button></td>
+                <td><button onclick="addToScreen(event, 5)">5</button></td>
+                <td><button onclick="addToScreen(event, 6)">6</button></td>
+                <td><button onclick="handleBackspace(event)"><-</button></td>
+                <td><button onclick="addToScreen(event, '*')">*</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="addToScreen(event, 1)">1</button></td>
+                <td><button onclick="addToScreen(event, 2)">2</button></td>
+                <td><button onclick="addToScreen(event, 3)">3</button></td>
+                <td><button onclick="addToScreen(event, '+')">+</button></td>
+                <td><button onclick="addToScreen(event, '-')">-</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="addToScreen(event, 0)">0</button></td>
+                <td><button onclick="addToScreen(event, '.')">.</button></td>
+                <td><button onclick="addToScreen(event, '00')">00</button></td>
+                <td colspan="2" onclick="findResult(event)"><button>=</button></td>
+            </tr>
+        </table>
+        <script>
+            function addToScreen(event, character) {
+                console.log(character);
+                var s = document.querySelector("#screen");
+
+                // concatenating old value in screen and character
+                s.value = s.value + character;//DOM manipulation s.value
+            }
+
+            function findResult(event) {
+                var s = document.querySelector("#screen");
+                var result = eval(s.value); // evaluates a string expression into value,
+//                eg. 2+2 = 4
+
+                s.value = result;
+            }
+
+            function handleBackspace(event) {
+                var s = document.querySelector("#screen");
+                var newValue = s.value.slice(0, s.value.length - 1);
+
+                s.value = newValue;
+            }
+
+            function clearScreen(event) {
+                var s = document.querySelector("#screen");
+
+                s.value = "";
+            }
+        </script>
+    </body>
+</html>

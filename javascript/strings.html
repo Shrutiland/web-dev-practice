@@ -1,0 +1,41 @@
+<html>
+    <head><title>This is my JS doc</title></head>
+    <body>
+        <script type="text/javascript">
+            // String example: string + string
+            var name1 = "Ram";
+            var name2 = "Shrestha";
+            var fullName = name1 + " " + name2;
+            document.write(fullName);
+            alert(fullName);
+            console.log(fullName);
+            var capitalName = fullName.toUpperCase();
+            console.log(capitalName);
+            alert(capitalName);
+
+            var smallName = fullName.toLowerCase();
+            console.log(smallName);
+            alert(smallName);
+
+            // concatenation Number + string
+            var length = 20;  //Number
+            var unit = "cm"; //String
+            alert(length + unit);
+            console.log(length + unit);
+
+            // Number + Number + string
+            document.write(20 + 30 + "km");
+
+            document.write("<br>");
+            // string + Number + Number
+            document.write("hello" + 1 + 2);
+            document.write("<br>");
+            document.write("hello" + (1 + 2));
+
+            var city = "KATHMANDU";
+            document.write("<br>");
+            document.write(city.slice(0, 1) + "<br>");
+            document.write(city.slice(0, 2) + "<br>");
+        </script>
+    </body>
+</html>

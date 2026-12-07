@@ -1,0 +1,54 @@
+<html>
+    <head><title>Operators</title></head>
+    <body>
+        <script>
+            // Operators: Arithmetic, Relational, Logical, Assignment, Ternary, typeof
+            // Example of Artithemetic operators
+            var a = Number(prompt("Enter a number"));
+            var b = Number(prompt("Enter another number"));
+
+            var sum = a + b;
+            var diff = a - b;
+            var div = a / b;
+            var prod = a * b;
+            var remainder = a % b;
+
+            document.write("Sum = " + sum);
+            document.write("<br>");
+
+            // Increment and Decrement
+            a--; // Decrement
+            document.write("The value of a after decrement: " + a);
+            var exp = 2 + 3 * 10; // * has more precedence over +
+            // Assignment Operator
+            var x = x + 1; // var x += 1;
+            var y = y - 1; // var y -= 1;
+            var m = m * 2; // var m *= 2;
+
+            // Strict equality vs equality
+            var x = 3; // Number
+            var y = "3"; // String
+            var result1 = x == y; // type conversion then check
+            var result2 = x === y; // no type conversion
+            document.write("<br>");
+            document.write("x = "+ x + " y = " + y);
+            document.write("x == y : " + result1);
+            document.write("<br>");
+            document.write("x === y : " + result2);
+
+            // Logical Operator: works on boolean
+            var isMarried = false;
+            var isExperienced = true;
+
+            var condition = !isMarried && isExperienced;
+            document.write("<br>");
+            document.write("The person is not married and experienced: " + condition);
+            document.write("<br>");
+            document.write("Type of x " + typeof x);
+            document.write("<br>");
+            document.write("Type of y " + typeof y);
+            document.write("<br>");
+            document.write("Type of isMarried " + typeof isMarried);
+        </script>
+    </body>
+</html>

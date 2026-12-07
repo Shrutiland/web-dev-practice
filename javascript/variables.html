@@ -1,0 +1,42 @@
+<html>
+    <head><title>Variables</title></head>
+    <body>
+        <script>
+            // Variable: Containers for storing data
+            // Declare, Initialize, Naming
+
+            // declare: we can delcare variable using var, let and const
+            var a, b, c, d;
+            a = 5;
+            b = 2;
+            c = 10;
+            d = 12;
+
+            // Declare and initialize
+            var apple = 1; // old way
+            let mango = 2; // ES 6 feature; variable can change
+            const abcd = 100; // ES 6 feature; cannot be changed after initialization
+
+            // New browsers support let and const
+            // All the browsers support var
+
+            // Naming Rules for Indentifiers (name of variable, function and other user defined entities)
+            /**
+            - Names can contain letters, digits, underscores, and dollar signs.
+            - Names must begin with a letter
+            - Names can also begin with $ and _
+            - Names are case sensitive (y and Y are different variables)
+            - Reserved words (like JavaScript keywords) cannot be used as names
+            **/
+
+            var x = Number(prompt("Enter a number"));
+            var y = Number(prompt("Enter another number"));
+
+            var sum = x + y;
+
+            document.write("The sum is " + sum);
+
+
+        </script>
+    </body>
+</html>
